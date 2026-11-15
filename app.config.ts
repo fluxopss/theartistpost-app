@@ -33,6 +33,9 @@ const VARIANTS = {
     name: "Artist Post (Preview)",
   },
   production: { id: PRODUCTION_ID, androidId: ANDROID_PRODUCTION_ID, name: null },
+  // TAP production: ships under The Artist Post Inc's own Apple team
+  // (SUJ8AX7WH5) with the same identifier as the Android production app.
+  tap: { id: ANDROID_PRODUCTION_ID, androidId: ANDROID_PRODUCTION_ID, name: null },
 } as const;
 
 type Variant = keyof typeof VARIANTS;

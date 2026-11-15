@@ -48,6 +48,15 @@
         "EXPO_PUBLIC_API_URL": "https://theartistpost.fluxlab.agency",
         "EXPO_PUBLIC_SITE_URL": "https://theartistpost.org"
       }
+    },
+    "production-tap": {
+      "extends": "production",
+      "environment": "production",
+      "env": {
+        "APP_VARIANT": "tap",
+        "EXPO_PUBLIC_API_URL": "https://theartistpost.fluxlab.agency",
+        "EXPO_PUBLIC_SITE_URL": "https://theartistpost.org"
+      }
     }
   },
   "submit": {
