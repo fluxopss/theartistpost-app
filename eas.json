@@ -68,6 +68,11 @@
         "serviceAccountKeyPath": "./secrets/play-service-account.json",
         "track": "internal"
       }
+    },
+    "production-tap": {
+      "ios": {
+        "ascAppId": "6835227629"
+      }
     }
   }
 }
