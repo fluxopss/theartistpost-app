@@ -1,0 +1,22 @@
+name: EAS Submit — iOS
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_id:
+        type: string
+        required: true
+        description: Build ID to submit to the App Store
+      submitProfile:
+        type: string
+        required: false
+        default: production-tap
+        description: eas.json submit profile to use
+
+jobs:
+  submit_ios:
+    name: Submit iOS build to App Store Connect
+    type: submit
+    params:
+      build_id: ${{ inputs.build_id }}
+      profile: ${{ inputs.submitProfile }}
